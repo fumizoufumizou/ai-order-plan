@@ -1,6 +1,6 @@
-PLAN_ID=20261221_1400
-CREATED_JST=2026-12-21 14:01:00
-SOURCE_TECH_UPDATED=2026-12-21 14:00:01
+PLAN_ID=20261221_1600
+CREATED_JST=2026-12-21 16:02:09
+SOURCE_TECH_UPDATED=2026-12-21 16:00:01
 EXPIRES_JST=2026-12-21 23:59:00
 CANCEL_ALL_JST=2026-12-21 23:59:00
 APPROVED=1
@@ -14,7 +14,7 @@ SL=161.30
 TP=161.95
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Buy at daily pivot P 161.479 and VAL 161.468 cluster; D1/H4/H1/M15 up, FUND up low, TP before 162.00 round.
+NOTE=Grade B. Buy at daily pivot P 161.479 and VAL 161.484 cluster; D1/H4/H1/M15 up, FUND up low, TP before 162.00 round.
 ---
 GROUP=XAUUSD_SELLLIMIT
 SYMBOL=XAUUSD
@@ -25,7 +25,7 @@ SL=3683.9
 TP=3660.6
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell retest of prior-week VWAP 3679.099; D1/H4/H1 down, FUND down low, M15 rebound into resistance, TP at prior-day VWAP 3660.542.
+NOTE=Grade B. Sell retest of prior-week VWAP 3679.099; D1/H4/H1/M15 down, FUND down low, TP at prior-day VWAP 3660.542.
 ---
 GROUP=XAUUSD_SELLSTOP
 SYMBOL=XAUUSD
@@ -36,7 +36,7 @@ SL=3655.6
 TP=3619.5
 EXIT_PROFILE=BREAKOUT
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Break below today low 3643.693 after VAL loss; D1/H4/H1 down, FUND down low, TP before daily pivot S1 3618.768.
+NOTE=Grade B. Break below today low 3643.693 after VAL 3657.071 loss; D1/H4/H1/M15 down, FUND down low, TP before daily pivot S1 3618.768.
 ---
 GROUP=GBPUSD_SELLLIMIT
 SYMBOL=GBPUSD
@@ -47,6 +47,6 @@ SL=1.2874
 TP=1.2785
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell at VAH 1.28349 and daily pivot R2 1.28382; D1/H4 down, FUND down low.
+NOTE=Grade B. Sell at VAH 1.28318 and daily pivot R2 1.28382 cluster; D1/H4/H1/M15 down, FUND down low, TP before pivot P 1.27834.
 ---
 END
