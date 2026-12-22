@@ -1,6 +1,6 @@
-PLAN_ID=20261222_1600
-CREATED_JST=2026-12-22 16:00:00
-SOURCE_TECH_UPDATED=2026-12-22 15:55:05
+PLAN_ID=20261222_1900
+CREATED_JST=2026-12-22 19:00:00
+SOURCE_TECH_UPDATED=2026-12-22 18:55:01
 EXPIRES_JST=2026-12-22 23:59:00
 CANCEL_ALL_JST=2026-12-22 23:59:00
 APPROVED=1
@@ -14,7 +14,7 @@ SL=161.28
 TP=161.92
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Buy at VAL 161.45 cluster; D1 up and FUND up low, TP before pivot R1 161.95.
+NOTE=Grade B. Buy at VAL 161.43 cluster; D1 up and FUND up low, TP before pivot R1 161.95.
 CANCEL_JST=2026-12-22 21:45:00
 CANCEL_REASON=S event US ADP weekly 22:15 JST
 ---
@@ -35,12 +35,12 @@ GROUP=XAUUSD_SELLSTOP
 SYMBOL=XAUUSD
 SIDE=SELL
 TYPE=STOP
-PRICE=3590.8
-SL=3600.5
+PRICE=3588.0
+SL=3596.0
 TP=3571.0
 EXIT_PROFILE=BREAKOUT
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Break below intraday low 3591.2 after 3600 round broken; all timeframes down, FUND down low, TP before 20-day low 3570.7.
+NOTE=Grade B. Continuation below 3590 after 3600 round and pivot S1 broken; all timeframes down, FUND down low, TP before 20-day low 3570.7.
 CANCEL_JST=2026-12-22 21:45:00
 CANCEL_REASON=S event US ADP weekly 22:15 JST
 ---
@@ -53,7 +53,7 @@ SL=1.2830
 TP=1.2757
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell at VAH 1.2802 and 1.28 round cluster; all timeframes down, FUND neutral low, TP before pivot S1 1.2756.
+NOTE=Grade B. Sell at VAH 1.2801 and 1.28 round cluster; all timeframes down, FUND neutral low, TP before pivot S1 1.2756.
 CANCEL_JST=2026-12-22 21:45:00
 CANCEL_REASON=S event US ADP weekly 22:15 JST
 ---
