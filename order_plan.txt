@@ -1,6 +1,6 @@
-PLAN_ID=20261222_1000
-CREATED_JST=2026-12-22 10:14:00
-SOURCE_TECH_UPDATED=2026-12-22 10:10:01
+PLAN_ID=20261222_1300
+CREATED_JST=2026-12-22 13:01:00
+SOURCE_TECH_UPDATED=2026-12-22 13:00:01
 EXPIRES_JST=2026-12-22 23:59:00
 CANCEL_ALL_JST=2026-12-22 23:59:00
 APPROVED=1
@@ -14,7 +14,7 @@ SL=161.28
 TP=161.92
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Buy at VAL 161.457 cluster; all timeframes up, FUND up low, TP before pivot R2 161.94 and prior high 161.93.
+NOTE=Grade B. Buy at VAL 161.45 cluster; all timeframes up, FUND up low, TP before pivot R1 161.95.
 CANCEL_JST=2026-12-22 21:45:00
 CANCEL_REASON=S event US ADP weekly 22:15 JST
 ---
@@ -27,7 +27,7 @@ SL=3647.0
 TP=3612.5
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell retest of prior-day VWAP/pivot P/VAL cluster 3642.2-3642.5; all timeframes down, FUND down low, TP before pivot S1 3612.055.
+NOTE=Grade B. Sell retest of prior-day VWAP/pivot P/VAL cluster 3642.2; all timeframes down, FUND down low, TP above 5-day low 3612.1.
 CANCEL_JST=2026-12-22 21:45:00
 CANCEL_REASON=S event US ADP weekly 22:15 JST
 ---
@@ -35,12 +35,12 @@ GROUP=XAUUSD_SELLSTOP
 SYMBOL=XAUUSD
 SIDE=SELL
 TYPE=STOP
-PRICE=3589.8
-SL=3601.0
-TP=3560.0
+PRICE=3599.8
+SL=3612.5
+TP=3571.0
 EXIT_PROFILE=BREAKOUT
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Break below 5-day low 3590.06 and 3600 round; all timeframes down, FUND down low, TP before VAL 3559.032.
+NOTE=Grade B. Break below 3600 round after 5/10-day low 3612.1 already broken intraday; all timeframes down, FUND down low, TP before 20-day low 3570.7.
 CANCEL_JST=2026-12-22 21:45:00
 CANCEL_REASON=S event US ADP weekly 22:15 JST
 ---
@@ -53,7 +53,7 @@ SL=1.2830
 TP=1.2757
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell at VAH 1.28023 and 1.28 round cluster; all timeframes down, FUND neutral low, TP before pivot S1 1.27555.
+NOTE=Grade B. Sell at VAH 1.2802 and 1.28 round cluster; all timeframes down, FUND neutral low, TP before pivot S1 1.2756.
 CANCEL_JST=2026-12-22 21:45:00
 CANCEL_REASON=S event US ADP weekly 22:15 JST
 ---
