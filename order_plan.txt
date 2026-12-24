@@ -1,6 +1,6 @@
-PLAN_ID=20261224_1300
-CREATED_JST=2026-12-24 12:59:00
-SOURCE_TECH_UPDATED=2026-12-24 12:55:05
+PLAN_ID=20261224_1600
+CREATED_JST=2026-12-24 15:59:00
+SOURCE_TECH_UPDATED=2026-12-24 15:55:05
 EXPIRES_JST=2026-12-24 23:59:00
 CANCEL_ALL_JST=2026-12-24 23:59:00
 APPROVED=1
@@ -36,6 +36,6 @@ SL=1.2815
 TP=1.2755
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell in 1.2784-1.2788 POC/pivot R1 resistance zone; D1/H4/H1 down arrays, FUND flat low, dollar-supportive US data; TP above 1.2750 round support.
+NOTE=Grade B. Sell in 1.2780-1.2788 day-high/pivot R1 resistance zone; D1/H4/H1 down arrays, FUND flat low, dollar-supportive US data; TP above 1.2750 round support.
 ---
 END
