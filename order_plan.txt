@@ -1,6 +1,6 @@
-PLAN_ID=20261224_1000
-CREATED_JST=2026-12-24 10:01:00
-SOURCE_TECH_UPDATED=2026-12-24 09:55:05
+PLAN_ID=20261224_1300
+CREATED_JST=2026-12-24 12:59:00
+SOURCE_TECH_UPDATED=2026-12-24 12:55:05
 EXPIRES_JST=2026-12-24 23:59:00
 CANCEL_ALL_JST=2026-12-24 23:59:00
 APPROVED=1
@@ -16,17 +16,6 @@ EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
 NOTE=Grade B. Buy in 161.68-161.76 prev-week VWAP/prev VWAP/pivot P support zone; D1 up, FUND up low; SL below 161.50-161.57 S1/round zone, TP at 161.94 5-day high.
 ---
-GROUP=XAUUSD_SELLLIMIT
-SYMBOL=XAUUSD
-SIDE=SELL
-TYPE=LIMIT
-PRICE=3620.5
-SL=3625.5
-TP=3605.0
-EXIT_PROFILE=COUNTER
-CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell in 3617.1-3621.7 day VWAP/H4 SMA20/day-high resistance zone; D1/H4/H1 down, FUND down low; TP at 3604.7 pivot P support.
----
 GROUP=XAUUSD_SELLSTOP
 SYMBOL=XAUUSD
 SIDE=SELL
@@ -36,7 +25,7 @@ SL=3610.0
 TP=3581.0
 EXIT_PROFILE=BREAKOUT
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell break below 3598.2-3604.7 prev VWAP/round/pivot P support zone; D1/H4/H1 down, FUND down low; TP at 3580.1 pivot S1.
+NOTE=Grade B. Sell break below 3598.2-3604.7 prev VWAP/round/pivot P support zone; D1/H4 down, FUND down low; TP at 3580.1 pivot S1.
 ---
 GROUP=GBPUSD_SELLLIMIT
 SYMBOL=GBPUSD
@@ -47,6 +36,6 @@ SL=1.2815
 TP=1.2755
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell in 1.2784-1.2788 POC/pivot R1 resistance zone; D1/H4/H1 down, FUND flat low, dollar-supportive US data; TP above 1.2750 round support.
+NOTE=Grade B. Sell in 1.2784-1.2788 POC/pivot R1 resistance zone; D1/H4/H1 down arrays, FUND flat low, dollar-supportive US data; TP above 1.2750 round support.
 ---
 END
