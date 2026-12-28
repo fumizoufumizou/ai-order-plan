@@ -1,41 +1,52 @@
-PLAN_ID=20261224_1900
-CREATED_JST=2026-12-24 18:59:00
-SOURCE_TECH_UPDATED=2026-12-24 18:55:05
-EXPIRES_JST=2026-12-24 23:59:00
-CANCEL_ALL_JST=2026-12-24 23:59:00
+PLAN_ID=20261228_1000
+CREATED_JST=2026-12-28 10:01:00
+SOURCE_TECH_UPDATED=2026-12-28 09:55:05
+EXPIRES_JST=2026-12-28 23:59:00
+CANCEL_ALL_JST=2026-12-28 23:59:00
 APPROVED=1
 ---
 GROUP=USDJPY_BUYLIMIT
 SYMBOL=USDJPY
 SIDE=BUY
 TYPE=LIMIT
-PRICE=161.68
-SL=161.40
-TP=161.95
+PRICE=161.74
+SL=161.64
+TP=161.99
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Buy in 161.68-161.76 prev-week VWAP/prev VWAP/pivot P support zone; D1 up, FUND up low; SL below 161.50-161.57 S1/round zone, TP at 161.94 5-day high.
+NOTE=Grade B. Buy at entry of 161.71-161.74 prev-week VWAP/pivot S1/volume support zone; D1/H1 up, FUND up low; SL below zone, TP before 162.00 resistance zone.
+---
+GROUP=XAUUSD_SELLLIMIT
+SYMBOL=XAUUSD
+SIDE=SELL
+TYPE=LIMIT
+PRICE=3637.5
+SL=3642.5
+TP=3626.0
+EXIT_PROFILE=COUNTER
+CONFIDENCE=MEDIUM
+NOTE=Grade B. Sell at deeper side of 3635.3-3637.8 pivot P/prev VWAP resistance zone; D1/H4 down, FUND flat low; SL outside zone within 50pips, TP at weekly VWAP area.
 ---
 GROUP=XAUUSD_SELLSTOP
 SYMBOL=XAUUSD
 SIDE=SELL
 TYPE=STOP
-PRICE=3596.0
+PRICE=3598.0
 SL=3610.0
-TP=3581.0
+TP=3580.0
 EXIT_PROFILE=BREAKOUT
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell break below 3598.2-3604.7 prev VWAP/round/pivot P support zone; D1/H4 down, FUND down low; TP at 3580.1 pivot S1.
+NOTE=Grade B. Sell break below 3600.0-3608.0 round/pivot S1/volume support zone; D1/H4 down, FUND flat low; TP toward pivot S2 3579.2.
 ---
 GROUP=GBPUSD_SELLLIMIT
 SYMBOL=GBPUSD
 SIDE=SELL
 TYPE=LIMIT
-PRICE=1.2785
-SL=1.2815
-TP=1.2755
+PRICE=1.2800
+SL=1.2810
+TP=1.2788
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell in 1.2780-1.2788 day-high/pivot R1 resistance zone; D1/H4/H1 down arrays, FUND flat low, dollar-supportive US data; TP above 1.2750 round support.
+NOTE=Grade B. Sell at 1.2800 round/volume resistance; D1/H4 down, FUND flat low, UK holiday thin trade; TP at top of 1.2775-1.2787 VWAP/pivot support zone.
 ---
 END
