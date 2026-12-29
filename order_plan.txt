@@ -1,6 +1,6 @@
-PLAN_ID=20261229_1000
-CREATED_JST=2026-12-29 10:00:00
-SOURCE_TECH_UPDATED=2026-12-29 09:55:03
+PLAN_ID=20261229_1300
+CREATED_JST=2026-12-29 13:00:00
+SOURCE_TECH_UPDATED=2026-12-29 12:55:03
 EXPIRES_JST=2026-12-29 23:59:00
 CANCEL_ALL_JST=2026-12-29 23:59:00
 APPROVED=1
@@ -9,23 +9,23 @@ GROUP=USDJPY_BUYLIMIT
 SYMBOL=USDJPY
 SIDE=BUY
 TYPE=LIMIT
-PRICE=162.60
+PRICE=162.65
 SL=162.42
 TP=162.89
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Buy pullback to entrance of 162.50-162.60 prev/day VWAP and round support zone; all timeframes up, FUND up low; SL below pivot P 162.45, TP before 162.91 recent high.
+NOTE=Grade B. Buy pullback to entrance of 162.50-162.65 prev/day VWAP and round support zone; all timeframes up, FUND up low; SL below pivot P 162.45, TP before 162.91 recent high.
 ---
 GROUP=XAUUSD_SELLLIMIT
 SYMBOL=XAUUSD
 SIDE=SELL
 TYPE=LIMIT
-PRICE=3609.7
-SL=3614.5
-TP=3600.5
+PRICE=3618.0
+SL=3622.0
+TP=3610.0
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell at pivot P 3609.4 resistance; D1/H4/H1 down, FUND down low; SL outside resistance within 50pips, TP above 3600.0-3602.8 VWAP zone.
+NOTE=Grade B. Re-entry sell at deeper side of 3617.1-3618.0 H1 SMA50 and prev week VWAP resistance zone after previous sell limit reached entry then passed SL level; D1/H4/H1 down, FUND down low; TP above pivot P 3609.4.
 ---
 GROUP=XAUUSD_SELLSTOP
 SYMBOL=XAUUSD
@@ -36,7 +36,7 @@ SL=3607.5
 TP=3585.0
 EXIT_PROFILE=BREAKOUT
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell break below 3600.0 round and VWAP support zone; D1/H4/H1 down; TP above 3583.3-3591.2 VAL/POC zone.
+NOTE=Grade B. Re-entry sell break below 3600.0 round and VWAP support zone after previous sell stop reached entry then passed SL level; D1/H4/H1 down; TP above VAL 3583.4.
 ---
 GROUP=GBPUSD_SELLLIMIT
 SYMBOL=GBPUSD
@@ -47,7 +47,7 @@ SL=1.2810
 TP=1.2776
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell at deeper side of 1.2798-1.2800 pivot R1/round/volume resistance zone; D1/H4/H1 down; TP above 1.2770-1.2775 VWAP zone.
+NOTE=Grade B. Sell at deeper side of 1.2798-1.2800 pivot R1/round/volume resistance zone; D1/H4/H1 down; TP above 1.2770-1.2779 VWAP zone.
 ---
 GROUP=GBPUSD_SELLSTOP
 SYMBOL=GBPUSD
