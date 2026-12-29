@@ -1,20 +1,20 @@
-PLAN_ID=20261228_1900
-CREATED_JST=2026-12-28 19:00:00
-SOURCE_TECH_UPDATED=2026-12-28 18:55:03
-EXPIRES_JST=2026-12-28 23:59:00
-CANCEL_ALL_JST=2026-12-28 23:59:00
+PLAN_ID=20261229_1000
+CREATED_JST=2026-12-29 10:00:00
+SOURCE_TECH_UPDATED=2026-12-29 09:55:03
+EXPIRES_JST=2026-12-29 23:59:00
+CANCEL_ALL_JST=2026-12-29 23:59:00
 APPROVED=1
 ---
 GROUP=USDJPY_BUYLIMIT
 SYMBOL=USDJPY
 SIDE=BUY
 TYPE=LIMIT
-PRICE=162.38
-SL=162.18
-TP=162.85
+PRICE=162.60
+SL=162.42
+TP=162.89
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Buy pullback to entrance of 162.34-162.38 day/weekly VWAP and pivot R3 support zone; D1/H4/H1 up, FUND up low, Cuba strike dollar buying; SL below 162.21-162.26 zone, TP before day high.
+NOTE=Grade B. Buy pullback to entrance of 162.50-162.60 prev/day VWAP and round support zone; all timeframes up, FUND up low; SL below pivot P 162.45, TP before 162.91 recent high.
 ---
 GROUP=XAUUSD_SELLLIMIT
 SYMBOL=XAUUSD
@@ -22,42 +22,42 @@ SIDE=SELL
 TYPE=LIMIT
 PRICE=3609.7
 SL=3614.5
-TP=3600.0
+TP=3600.5
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell at deeper side of 3608.0-3609.7 pivot S1/day/weekly VWAP resistance zone; D1/H4 down; SL outside zone within 50pips, TP at 3600.0 round.
+NOTE=Grade B. Sell at pivot P 3609.4 resistance; D1/H4/H1 down, FUND down low; SL outside resistance within 50pips, TP above 3600.0-3602.8 VWAP zone.
 ---
 GROUP=XAUUSD_SELLSTOP
 SYMBOL=XAUUSD
 SIDE=SELL
 TYPE=STOP
-PRICE=3567.5
-SL=3579.5
-TP=3552.0
+PRICE=3599.5
+SL=3607.5
+TP=3585.0
 EXIT_PROFILE=BREAKOUT
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell break below 3567.8 recent 5/10/20d low; D1/H4 down; TP toward pivot S3 3551.9.
+NOTE=Grade B. Sell break below 3600.0 round and VWAP support zone; D1/H4/H1 down; TP above 3583.3-3591.2 VAL/POC zone.
 ---
 GROUP=GBPUSD_SELLLIMIT
 SYMBOL=GBPUSD
 SIDE=SELL
 TYPE=LIMIT
-PRICE=1.2787
-SL=1.2797
-TP=1.2765
+PRICE=1.2800
+SL=1.2810
+TP=1.2776
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell at deeper side of 1.2775-1.2787 VWAP/pivot P resistance zone; D1/H4 down, UK holiday thin trade; TP above 1.2750 support.
+NOTE=Grade B. Sell at deeper side of 1.2798-1.2800 pivot R1/round/volume resistance zone; D1/H4/H1 down; TP above 1.2770-1.2775 VWAP zone.
 ---
 GROUP=GBPUSD_SELLSTOP
 SYMBOL=GBPUSD
 SIDE=SELL
 TYPE=STOP
 PRICE=1.2748
-SL=1.2760
+SL=1.2762
 TP=1.2731
 EXIT_PROFILE=BREAKOUT
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell break below 1.2750 pivot S1/round/volume support; D1/H4 down; TP before 1.2729 recent 5d low.
+NOTE=Grade B. Sell break below 1.2750-1.2753 round/pivot S1 support zone; D1/H4/H1 down; TP before 1.2729 recent 5d low.
 ---
 END
