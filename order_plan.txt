@@ -1,6 +1,6 @@
-PLAN_ID=20261229_1300
-CREATED_JST=2026-12-29 13:00:00
-SOURCE_TECH_UPDATED=2026-12-29 12:55:03
+PLAN_ID=20261229_1600
+CREATED_JST=2026-12-29 16:00:00
+SOURCE_TECH_UPDATED=2026-12-29 15:55:03
 EXPIRES_JST=2026-12-29 23:59:00
 CANCEL_ALL_JST=2026-12-29 23:59:00
 APPROVED=1
@@ -14,7 +14,7 @@ SL=162.42
 TP=162.89
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Buy pullback to entrance of 162.50-162.65 prev/day VWAP and round support zone; all timeframes up, FUND up low; SL below pivot P 162.45, TP before 162.91 recent high.
+NOTE=Grade B. Buy pullback inside 162.50-162.67 prev/day VWAP and round support zone; all timeframes up, FUND up low; SL below pivot P 162.45, TP before 162.91 recent high.
 ---
 GROUP=XAUUSD_SELLLIMIT
 SYMBOL=XAUUSD
@@ -25,7 +25,7 @@ SL=3622.0
 TP=3610.0
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Re-entry sell at deeper side of 3617.1-3618.0 H1 SMA50 and prev week VWAP resistance zone after previous sell limit reached entry then passed SL level; D1/H4/H1 down, FUND down low; TP above pivot P 3609.4.
+NOTE=Grade B. Sell at deeper side of 3616.7-3618.0 H1 SMA50, prev week VWAP and volume resistance zone; entry already reached since previous plan, SL/TP levels not reached, same condition continued without adding a duplicate scenario; D1/H4/H1 down, FUND down low; TP above pivot P 3609.4.
 ---
 GROUP=XAUUSD_SELLSTOP
 SYMBOL=XAUUSD
@@ -36,7 +36,7 @@ SL=3607.5
 TP=3585.0
 EXIT_PROFILE=BREAKOUT
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Re-entry sell break below 3600.0 round and VWAP support zone after previous sell stop reached entry then passed SL level; D1/H4/H1 down; TP above VAL 3583.4.
+NOTE=Grade B. Sell break below 3600.0-3601.4 round/prev VWAP support zone; D1/H4/H1 down; TP above VAL 3582.1.
 ---
 GROUP=GBPUSD_SELLLIMIT
 SYMBOL=GBPUSD
