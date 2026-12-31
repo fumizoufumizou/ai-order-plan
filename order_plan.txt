@@ -1,41 +1,41 @@
-PLAN_ID=20261230_1900
-CREATED_JST=2026-12-30 19:00:00
-SOURCE_TECH_UPDATED=2026-12-30 18:55:03
-EXPIRES_JST=2026-12-30 23:59:00
-CANCEL_ALL_JST=2026-12-30 23:59:00
+PLAN_ID=20261231_1000
+CREATED_JST=2026-12-31 10:00:00
+SOURCE_TECH_UPDATED=2026-12-31 09:55:02
+EXPIRES_JST=2026-12-31 23:59:00
+CANCEL_ALL_JST=2026-12-31 23:59:00
 APPROVED=1
 ---
 GROUP=USDJPY_BUYLIMIT
 SYMBOL=USDJPY
 SIDE=BUY
 TYPE=LIMIT
-PRICE=162.28
-SL=162.18
-TP=162.57
+PRICE=162.00
+SL=161.90
+TP=162.40
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Buy at deeper side of 162.26-162.40 pivot S3/S2 support zone after afternoon plunge stabilised; D1/H4 up, FUND up low; TP at 162.50-162.57 resistance zone top.
+NOTE=Grade B. Buy at deeper side of 162.00-162.05 round/pivot S1 support zone; D1/H4 up, FUND up low; TP before 162.42-162.44 pivot P/prev VWAP resistance zone.
 ---
 GROUP=XAUUSD_SELLLIMIT
 SYMBOL=XAUUSD
 SIDE=SELL
 TYPE=LIMIT
-PRICE=3590.0
-SL=3594.5
-TP=3568.0
+PRICE=3542.0
+SL=3546.5
+TP=3515.0
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell at deeper side of 3579.7-3590.1 VAL/prev VWAP/POC resistance zone; D1/H4/H1 down, FUND down low; TP above pivot P 3567.5.
+NOTE=Grade B. Sell at deeper side of 3535.8-3542.1 pivot P/prev VWAP resistance zone; all timeframes down, FUND down low; TP above 3513.5 recent 20d low.
 ---
 GROUP=GBPUSD_SELLLIMIT
 SYMBOL=GBPUSD
 SIDE=SELL
 TYPE=LIMIT
-PRICE=1.2753
-SL=1.2765
-TP=1.2730
+PRICE=1.2716
+SL=1.2730
+TP=1.2698
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell at deeper side of 1.2750-1.2753 round/pivot P resistance zone; all timeframes down; TP above 1.2724 recent 5d low.
+NOTE=Grade B. Sell at deeper side of 1.2711-1.2716 pivot P/prev VWAP resistance zone; all timeframes down, FUND down low; TP above 1.2696 recent 20d low.
 ---
 END
