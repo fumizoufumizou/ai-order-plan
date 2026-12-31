@@ -1,6 +1,6 @@
-PLAN_ID=20261231_1600
-CREATED_JST=2026-12-31 16:00:00
-SOURCE_TECH_UPDATED=2026-12-31 15:55:02
+PLAN_ID=20261231_1900
+CREATED_JST=2026-12-31 19:12:15
+SOURCE_TECH_UPDATED=2026-12-31 19:10:02
 EXPIRES_JST=2026-12-31 23:59:00
 CANCEL_ALL_JST=2026-12-31 23:59:00
 APPROVED=1
@@ -14,7 +14,7 @@ SL=161.90
 TP=162.40
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Buy at deeper side of 162.00-162.05 round/pivot S1 support zone; D1/H4 up, FUND up low; TP before 162.42-162.44 pivot P/prev VWAP resistance zone.
+NOTE=Grade B. Buy at deeper side of 162.00-162.05 round/pivot S1 support zone; D1/H4 up, FUND up low; TP before 162.42-162.44 pivot P/prev VWAP zone.
 ---
 GROUP=GBPUSD_SELLLIMIT
 SYMBOL=GBPUSD
@@ -25,6 +25,6 @@ SL=1.2730
 TP=1.2686
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell at deeper side of 1.2711-1.2716 pivot P/prev VWAP resistance zone; all timeframes down, FUND down low; TP above 1.2684 pivot S1 after 1.2696 recent low broke.
+NOTE=Grade B. Re-entry sell at deeper side of 1.2711-1.2716 pivot P/prev VWAP resistance zone after prior entry and TP levels were reached; all timeframes down, FUND down low; TP above 1.2684 pivot S1.
 ---
 END
