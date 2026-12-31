@@ -1,6 +1,6 @@
-PLAN_ID=20261231_1000
-CREATED_JST=2026-12-31 10:00:00
-SOURCE_TECH_UPDATED=2026-12-31 09:55:02
+PLAN_ID=20261231_1300
+CREATED_JST=2026-12-31 13:00:00
+SOURCE_TECH_UPDATED=2026-12-31 12:55:02
 EXPIRES_JST=2026-12-31 23:59:00
 CANCEL_ALL_JST=2026-12-31 23:59:00
 APPROVED=1
@@ -16,26 +16,15 @@ EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
 NOTE=Grade B. Buy at deeper side of 162.00-162.05 round/pivot S1 support zone; D1/H4 up, FUND up low; TP before 162.42-162.44 pivot P/prev VWAP resistance zone.
 ---
-GROUP=XAUUSD_SELLLIMIT
-SYMBOL=XAUUSD
-SIDE=SELL
-TYPE=LIMIT
-PRICE=3542.0
-SL=3546.5
-TP=3515.0
-EXIT_PROFILE=COUNTER
-CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell at deeper side of 3535.8-3542.1 pivot P/prev VWAP resistance zone; all timeframes down, FUND down low; TP above 3513.5 recent 20d low.
----
 GROUP=GBPUSD_SELLLIMIT
 SYMBOL=GBPUSD
 SIDE=SELL
 TYPE=LIMIT
 PRICE=1.2716
 SL=1.2730
-TP=1.2698
+TP=1.2686
 EXIT_PROFILE=COUNTER
 CONFIDENCE=MEDIUM
-NOTE=Grade B. Sell at deeper side of 1.2711-1.2716 pivot P/prev VWAP resistance zone; all timeframes down, FUND down low; TP above 1.2696 recent 20d low.
+NOTE=Grade B. Sell at deeper side of 1.2711-1.2716 pivot P/prev VWAP resistance zone; all timeframes down, FUND down low; TP above 1.2684 pivot S1 after 1.2696 recent low broke.
 ---
 END
